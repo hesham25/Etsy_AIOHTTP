@@ -18,7 +18,7 @@ headers = {
     'sec-fetch-dest': 'empty',
     'referer': 'https://www.etsy.com/c?ref=pagination&explicit=1&page=241',
     'accept-language': 'en-US,en;q=0.9',
-    'cookie': 'uaid=sei8M8705bZgrlc8hQKIU0Y5vuVjZACChMSalTC6Wqk0MTNFyUrJ1MAoXzc_N8ewyL3Ay7MiMKy8yjs3IKkipSTCSamWAQA.; user_prefs=7-qFZFNGKoL6O6Jnl2q73j_-Nn9jZACChMSalTA6Wik02EVJJ680J0dHKTVPNzRYSUcJRIBFjCAULiKWAQA.; fve=1617001641.0; _gcl_au=1.1.595130933.1617001645; _ga=GA1.2.1945994983.1617001645; _gid=GA1.2.152633265.1617001645; ua=531227642bc86f3b5fd7103a0c0b4fd6; _pin_unauth=dWlkPU16TXlaVEUyWmpVdE1qVTFZeTAwTXpJMExUaGlNalV0T0RZeU5XWXpObUZoTkRFeg; last_browse_page=https^%^3A^%^2F^%^2Fwww.etsy.com^%^2Fshop^%^2Ftreasureimports; _uetsid=6be23450905d11eb85a7c70681d13d29; _uetvid=6be28070905d11ebbe58b979ee5b486c; granify.uuid=4e01b20f-05f9-48f4-a8e0-cbe014fd393b; pla_spr=0^|0^|1; granify.session.qivBM=-1; exp_hangover=EDyIV-MxC7DQq69qK1fyL4lMRWRjZACChMSalRC6NalaqTw1KT6xqCQzLTM5MzEnPiexJDUvuTK-0CTeyMDQUslKKTMvNSczPTMpJ1WplgEA',
+    'cookie': '<your etsy session cookies>',
 	}
 
 results = []
